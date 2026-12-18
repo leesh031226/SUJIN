@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "source": {
     "name": "ABC TV おはよう朝日です",
     "type": "official-json",
@@ -8,12 +8,12 @@
   },
   "sourceUrl": "https://www.asahi.co.jp/ohaasa/week/horoscope/",
   "status": "success",
-  "updatedAt": "2026-12-17T12:13:06.037911+09:00",
+  "updatedAt": "2026-12-18T11:13:52.604253+09:00",
   "fetch": {
     "ssl": "default system CA",
-    "onairDate": "20261217",
+    "onairDate": "20261218",
     "openStatus": "2",
-    "horoscopeId": "3065"
+    "horoscopeId": "3066"
   },
   "person": {
     "name": "수진",
@@ -24,253 +24,253 @@
     "horoscopeCode": "07"
   },
   "fortune": {
-    "rank": 4,
-    "messageJa": "才能が開花する予感♪ 遠慮せずに自己アピールを",
-    "messageKo": "재능이 꽃피울 것 같은 예감♪ 주저하지 말고 자신을 어필해 보세요",
+    "rank": 8,
+    "messageJa": "頑張りすぎて疲れ気味 今は無理せずひと休みしよう",
+    "messageKo": "너무 무리해서 좀 지친 것 같아. 지금은 무리하지 말고 잠시 쉬자.",
     "lucky": {
-      "itemJa": "のどあめ",
-      "itemKo": "목캔디"
+      "itemJa": "パソコン",
+      "itemKo": "컴퓨터"
     }
   },
   "allSigns": [
     {
       "rank": 1,
       "ranking_no": "1",
-      "horoscopeCode": "05",
-      "horoscope_st": "05",
-      "zodiac": "leo",
-      "zodiacKo": "사자자리",
-      "zodiacJa": "しし座",
-      "messageJa": "恋愛運が好調でハッピーに♥ 思いどおりの展開になるかも 楽しい時間を過ごしてね",
-      "messageKo": "연애 운이 좋아서 행복할 거예요♥ 생각한 대로 일이 풀릴지도 몰라요. 즐거운 시간 보내세요.",
-      "lucky": {
-        "itemJa": "巻き寿司",
-        "itemKo": "말이 초밥"
-      },
-      "sourceFields": {
-        "horoscope_detail_id": "36576",
-        "horoscope_id": "3065",
-        "rawHoroscopeText": "恋愛運が好調でハッピーに♥\t思いどおりの展開になるかも\t楽しい時間を過ごしてね\t\t巻き寿司"
-      }
-    },
-    {
-      "rank": 2,
-      "ranking_no": "2",
-      "horoscopeCode": "09",
-      "horoscope_st": "09",
-      "zodiac": "sagittarius",
-      "zodiacKo": "사수자리",
-      "zodiacJa": "いて座",
-      "messageJa": "皆からの評価が急上昇！ 大胆な行動が幸運のカギ",
-      "messageKo": "모두의 평가가 급상승! 대담한 행동이 행운의 열쇠",
-      "lucky": {
-        "itemJa": "カニ",
-        "itemKo": "게"
-      },
-      "sourceFields": {
-        "horoscope_detail_id": "36577",
-        "horoscope_id": "3065",
-        "rawHoroscopeText": "皆からの評価が急上昇！\t大胆な行動が幸運のカギ\t\t\tカニ"
-      }
-    },
-    {
-      "rank": 3,
-      "ranking_no": "3",
-      "horoscopeCode": "11",
-      "horoscope_st": "11",
-      "zodiac": "aquarius",
-      "zodiacKo": "물병자리",
-      "zodiacJa": "みずがめ座",
-      "messageJa": "成功を引き寄せるパワーあり ポジティブシンキングがＧＯＯＤ",
-      "messageKo": "성공을 끌어당기는 힘이 있다. 긍정적인 사고방식이 좋다.",
-      "lucky": {
-        "itemJa": "タオル",
-        "itemKo": "수건"
-      },
-      "sourceFields": {
-        "horoscope_detail_id": "36578",
-        "horoscope_id": "3065",
-        "rawHoroscopeText": "成功を引き寄せるパワーあり\tポジティブシンキングがＧＯＯＤ\t\t\tタオル"
-      }
-    },
-    {
-      "rank": 4,
-      "ranking_no": "4",
-      "horoscopeCode": "07",
-      "horoscope_st": "07",
-      "zodiac": "libra",
-      "zodiacKo": "천칭자리",
-      "zodiacJa": "てんびん座",
-      "messageJa": "才能が開花する予感♪ 遠慮せずに自己アピールを",
-      "messageKo": "재능이 꽃피울 것 같은 예감♪ 주저하지 말고 자신을 어필해 보세요",
-      "lucky": {
-        "itemJa": "のどあめ",
-        "itemKo": "목캔디"
-      },
-      "sourceFields": {
-        "horoscope_detail_id": "36579",
-        "horoscope_id": "3065",
-        "rawHoroscopeText": "才能が開花する予感♪\t遠慮せずに自己アピールを\t\t\tのどあめ"
-      }
-    },
-    {
-      "rank": 5,
-      "ranking_no": "5",
       "horoscopeCode": "01",
       "horoscope_st": "01",
       "zodiac": "aries",
       "zodiacKo": "양자리",
       "zodiacJa": "おひつじ座",
-      "messageJa": "夢に向かって一歩前進 具体的に計画を立てると◎",
-      "messageKo": "꿈을 향해 한 걸음 나아가기. 구체적인 계획을 세우면 좋습니다.",
+      "messageJa": "うれしい評価を得られるよ♪ 温めていた企画があれば 積極的にアピールしよう",
+      "messageKo": "기분 좋은 평가를 받을 수 있을 거야♪ 준비해 둔 기획이 있다면 적극적으로 어필해 보자",
       "lucky": {
-        "itemJa": "きゅうり",
-        "itemKo": "오이"
+        "itemJa": "ハーブ",
+        "itemKo": "허브"
       },
       "sourceFields": {
-        "horoscope_detail_id": "36580",
-        "horoscope_id": "3065",
-        "rawHoroscopeText": "夢に向かって一歩前進\t具体的に計画を立てると◎\t\t\tきゅうり"
+        "horoscope_detail_id": "36588",
+        "horoscope_id": "3066",
+        "rawHoroscopeText": "うれしい評価を得られるよ♪\t温めていた企画があれば\t積極的にアピールしよう\t\tハーブ"
       }
     },
     {
-      "rank": 6,
-      "ranking_no": "6",
-      "horoscopeCode": "03",
-      "horoscope_st": "03",
-      "zodiac": "gemini",
-      "zodiacKo": "쌍둥이자리",
-      "zodiacJa": "ふたご座",
-      "messageJa": "金運が少しずつ上昇する時 ショッピングは午後からがオススメ",
-      "messageKo": "재물운이 조금씩 오를 때는 오후부터 쇼핑하는 것을 추천합니다",
-      "lucky": {
-        "itemJa": "ブローチ",
-        "itemKo": "브로치"
-      },
-      "sourceFields": {
-        "horoscope_detail_id": "36581",
-        "horoscope_id": "3065",
-        "rawHoroscopeText": "金運が少しずつ上昇する時\tショッピングは午後からがオススメ\t\t\tブローチ"
-      }
-    },
-    {
-      "rank": 7,
-      "ranking_no": "7",
+      "rank": 2,
+      "ranking_no": "2",
       "horoscopeCode": "08",
       "horoscope_st": "08",
       "zodiac": "scorpio",
       "zodiacKo": "전갈자리",
       "zodiacJa": "さそり座",
-      "messageJa": "ためになる情報をＧＥＴ 周りの話に耳を傾けてみて",
-      "messageKo": "유익한 정보를 얻어보세요. 주변 사람들의 이야기에 귀를 기울여 보세요.",
+      "messageJa": "パワーがみなぎり活発に 大胆なアクションが◎",
+      "messageKo": "에너지가 넘치고 활기차며, 대담한 액션이 ◎",
       "lucky": {
-        "itemJa": "緑色",
-        "itemKo": "초록색"
+        "itemJa": "紺色",
+        "itemKo": "감색"
       },
       "sourceFields": {
-        "horoscope_detail_id": "36582",
-        "horoscope_id": "3065",
-        "rawHoroscopeText": "ためになる情報をＧＥＴ\t周りの話に耳を傾けてみて\t\t\t緑色"
+        "horoscope_detail_id": "36589",
+        "horoscope_id": "3066",
+        "rawHoroscopeText": "パワーがみなぎり活発に\t大胆なアクションが◎\t\t\t紺色"
       }
     },
     {
-      "rank": 8,
-      "ranking_no": "8",
+      "rank": 3,
+      "ranking_no": "3",
       "horoscopeCode": "04",
       "horoscope_st": "04",
       "zodiac": "cancer",
       "zodiacKo": "게자리",
       "zodiacJa": "かに座",
-      "messageJa": "今までの我慢が爆発するかも 不満があっても一度落ち着くように",
-      "messageKo": "지금까지 참아왔던 것이 터져 나올지도 모른다. 불만이 있어도 일단 마음을 가라앉히도록 하자.",
+      "messageJa": "価値観の変わる出来事が…！ 新しい分野にチャレンジしてみて",
+      "messageKo": "가치관이 바뀌게 되는 사건이…! 새로운 분야에 도전해 보자",
       "lucky": {
-        "itemJa": "宝石箱",
-        "itemKo": "보석 상자"
+        "itemJa": "ティーカップ",
+        "itemKo": "찻잔"
       },
       "sourceFields": {
-        "horoscope_detail_id": "36583",
-        "horoscope_id": "3065",
-        "rawHoroscopeText": "今までの我慢が爆発するかも\t不満があっても一度落ち着くように\t\t\t宝石箱"
+        "horoscope_detail_id": "36590",
+        "horoscope_id": "3066",
+        "rawHoroscopeText": "価値観の変わる出来事が…！\t新しい分野にチャレンジしてみて\t\t\tティーカップ"
       }
     },
     {
-      "rank": 9,
-      "ranking_no": "9",
+      "rank": 4,
+      "ranking_no": "4",
       "horoscopeCode": "12",
       "horoscope_st": "12",
       "zodiac": "pisces",
       "zodiacKo": "물고기자리",
       "zodiacJa": "うお座",
-      "messageJa": "人づきあいに疲れ気味… リフレッシュの時間を作ってね",
-      "messageKo": "사람들과 어울리느라 좀 지친 것 같네요… 기분 전환할 시간을 좀 가져보세요",
+      "messageJa": "魅力が高まり恋愛運ＵＰ♥ 好きな相手と進展があるかも",
+      "messageKo": "매력이 높아져 연애운이 상승♥ 마음에 드는 상대와 관계가 진전될지도 몰라요",
       "lucky": {
-        "itemJa": "白色",
-        "itemKo": "흰색"
+        "itemJa": "にしん",
+        "itemKo": "청어"
       },
       "sourceFields": {
-        "horoscope_detail_id": "36584",
-        "horoscope_id": "3065",
-        "rawHoroscopeText": "人づきあいに疲れ気味…\tリフレッシュの時間を作ってね\t\t\t白色"
+        "horoscope_detail_id": "36591",
+        "horoscope_id": "3066",
+        "rawHoroscopeText": "魅力が高まり恋愛運ＵＰ♥\t好きな相手と進展があるかも\t\t\tにしん"
       }
     },
     {
-      "rank": 10,
-      "ranking_no": "10",
+      "rank": 5,
+      "ranking_no": "5",
       "horoscopeCode": "10",
       "horoscope_st": "10",
       "zodiac": "capricorn",
       "zodiacKo": "염소자리",
       "zodiacJa": "やぎ座",
-      "messageJa": "独りよがりな態度に注意 仲間との協調性を大切に",
-      "messageKo": "자기중심적인 태도에 주의하고, 동료와의 협동심을 소중히 여기자",
+      "messageJa": "思わぬ幸運が舞い込む予感 年上の人と行動してみて",
+      "messageKo": "예기치 못한 행운이 찾아올 것 같은 예감. 연상인 사람과 함께 시간을 보내 보세요.",
       "lucky": {
-        "itemJa": "フォトフレーム",
-        "itemKo": "사진 액자"
+        "itemJa": "ピルケース",
+        "itemKo": "약통"
       },
       "sourceFields": {
-        "horoscope_detail_id": "36585",
-        "horoscope_id": "3065",
-        "rawHoroscopeText": "独りよがりな態度に注意\t仲間との協調性を大切に\t\t\tフォトフレーム"
+        "horoscope_detail_id": "36592",
+        "horoscope_id": "3066",
+        "rawHoroscopeText": "思わぬ幸運が舞い込む予感\t年上の人と行動してみて\t\t\tピルケース"
       }
     },
     {
-      "rank": 11,
-      "ranking_no": "11",
-      "horoscopeCode": "06",
-      "horoscope_st": "06",
-      "zodiac": "virgo",
-      "zodiacKo": "처녀자리",
-      "zodiacJa": "おとめ座",
-      "messageJa": "周囲に甘えすぎていない？ 自分のやるべき事に向き合って",
-      "messageKo": "주변에 너무 의존하고 있지는 않은가? 자신이 해야 할 일에 정면으로 맞서 보자",
-      "lucky": {
-        "itemJa": "ミートソースパスタ",
-        "itemKo": "미트소스 파스타"
-      },
-      "sourceFields": {
-        "horoscope_detail_id": "36586",
-        "horoscope_id": "3065",
-        "rawHoroscopeText": "周囲に甘えすぎていない？\t自分のやるべき事に向き合って\t\t\tミートソースパスタ"
-      }
-    },
-    {
-      "rank": 12,
-      "ranking_no": "12",
+      "rank": 6,
+      "ranking_no": "6",
       "horoscopeCode": "02",
       "horoscope_st": "02",
       "zodiac": "taurus",
       "zodiacKo": "황소자리",
       "zodiacJa": "おうし座",
-      "messageJa": "出費が増えて財布がピンチ 衝動買いをしてしまいそう 本当に必要かよく考えてね",
-      "messageKo": "지출이 늘어나서 지갑 사정이 빠듯해졌어. 충동구매를 할 것 같아. 정말 필요한 건지 잘 생각해 봐.",
+      "messageJa": "お得な買い物ができる日 ポイントカードをチェック",
+      "messageKo": "알뜰하게 쇼핑할 수 있는 날, 포인트 카드를 확인해 보세요",
       "lucky": {
-        "itemJa": "天ぷらうどん",
-        "itemKo": "덴푸라 우동"
+        "itemJa": "五穀米",
+        "itemKo": "오곡밥"
       },
       "sourceFields": {
-        "horoscope_detail_id": "36587",
-        "horoscope_id": "3065",
-        "rawHoroscopeText": "出費が増えて財布がピンチ\t衝動買いをしてしまいそう\t本当に必要かよく考えてね\t\t天ぷらうどん"
+        "horoscope_detail_id": "36593",
+        "horoscope_id": "3066",
+        "rawHoroscopeText": "お得な買い物ができる日\tポイントカードをチェック\t\t\t五穀米"
+      }
+    },
+    {
+      "rank": 7,
+      "ranking_no": "7",
+      "horoscopeCode": "05",
+      "horoscope_st": "05",
+      "zodiac": "leo",
+      "zodiacKo": "사자자리",
+      "zodiacJa": "しし座",
+      "messageJa": "インスピレーションがさえる時 アクティブな姿勢にツキあり",
+      "messageKo": "영감이 솟아날 때, 적극적인 태도에 행운이 따른다",
+      "lucky": {
+        "itemJa": "黒色",
+        "itemKo": "검은색"
+      },
+      "sourceFields": {
+        "horoscope_detail_id": "36594",
+        "horoscope_id": "3066",
+        "rawHoroscopeText": "インスピレーションがさえる時\tアクティブな姿勢にツキあり\t\t\t黒色"
+      }
+    },
+    {
+      "rank": 8,
+      "ranking_no": "8",
+      "horoscopeCode": "07",
+      "horoscope_st": "07",
+      "zodiac": "libra",
+      "zodiacKo": "천칭자리",
+      "zodiacJa": "てんびん座",
+      "messageJa": "頑張りすぎて疲れ気味 今は無理せずひと休みしよう",
+      "messageKo": "너무 무리해서 좀 지친 것 같아. 지금은 무리하지 말고 잠시 쉬자.",
+      "lucky": {
+        "itemJa": "パソコン",
+        "itemKo": "컴퓨터"
+      },
+      "sourceFields": {
+        "horoscope_detail_id": "36595",
+        "horoscope_id": "3066",
+        "rawHoroscopeText": "頑張りすぎて疲れ気味\t今は無理せずひと休みしよう\t\t\tパソコン"
+      }
+    },
+    {
+      "rank": 9,
+      "ranking_no": "9",
+      "horoscopeCode": "03",
+      "horoscope_st": "03",
+      "zodiac": "gemini",
+      "zodiacKo": "쌍둥이자리",
+      "zodiacJa": "ふたご座",
+      "messageJa": "恋のライバルに邪魔をされるかも 友達に相談するとＧＯＯＤ",
+      "messageKo": "사랑의 라이벌에게 방해를 받을지도 모른다. 친구에게 상담하는 것이 좋다.",
+      "lucky": {
+        "itemJa": "グレー",
+        "itemKo": "회색"
+      },
+      "sourceFields": {
+        "horoscope_detail_id": "36596",
+        "horoscope_id": "3066",
+        "rawHoroscopeText": "恋のライバルに邪魔をされるかも\t友達に相談するとＧＯＯＤ\t\t\tグレー"
+      }
+    },
+    {
+      "rank": 10,
+      "ranking_no": "10",
+      "horoscopeCode": "11",
+      "horoscope_st": "11",
+      "zodiac": "aquarius",
+      "zodiacKo": "물병자리",
+      "zodiacJa": "みずがめ座",
+      "messageJa": "集中力が途切れがちに いつも以上に慎重な行動を",
+      "messageKo": "집중력이 흐트러지기 쉬우니 평소보다 더 신중하게 행동하세요",
+      "lucky": {
+        "itemJa": "アスパラガス",
+        "itemKo": "아스파라거스"
+      },
+      "sourceFields": {
+        "horoscope_detail_id": "36597",
+        "horoscope_id": "3066",
+        "rawHoroscopeText": "集中力が途切れがちに\tいつも以上に慎重な行動を\t\t\tアスパラガス"
+      }
+    },
+    {
+      "rank": 11,
+      "ranking_no": "11",
+      "horoscopeCode": "09",
+      "horoscope_st": "09",
+      "zodiac": "sagittarius",
+      "zodiacKo": "사수자리",
+      "zodiacJa": "いて座",
+      "messageJa": "気持ちを抑え込みモヤモヤ 思いを素直に伝える事が大切",
+      "messageKo": "감정을 억누르다 보면 마음이 답답해지니, 솔직한 마음을 전하는 것이 중요합니다",
+      "lucky": {
+        "itemJa": "かっぱ巻き",
+        "itemKo": "카파마키"
+      },
+      "sourceFields": {
+        "horoscope_detail_id": "36598",
+        "horoscope_id": "3066",
+        "rawHoroscopeText": "気持ちを抑え込みモヤモヤ\t思いを素直に伝える事が大切\t\t\tかっぱ巻き"
+      }
+    },
+    {
+      "rank": 12,
+      "ranking_no": "12",
+      "horoscopeCode": "06",
+      "horoscope_st": "06",
+      "zodiac": "virgo",
+      "zodiacKo": "처녀자리",
+      "zodiacJa": "おとめ座",
+      "messageJa": "誤解を招いてしまいそう 疑われそうな発言は控えて 誰にでも丁寧な対応を",
+      "messageKo": "오해를 불러일으키거나 의심을 살 만한 발언은 삼가고, 누구에게나 정중하게 대하십시오.",
+      "lucky": {
+        "itemJa": "オレンジ色",
+        "itemKo": "주황색"
+      },
+      "sourceFields": {
+        "horoscope_detail_id": "36599",
+        "horoscope_id": "3066",
+        "rawHoroscopeText": "誤解を招いてしまいそう\t疑われそうな発言は控えて\t誰にでも丁寧な対応を\t\tオレンジ色"
       }
     }
   ]
